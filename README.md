@@ -1,10 +1,9 @@
-# Título
-## Título 2
-### Título 3
+# Linguagem MarkDown
+## Usando esse README pra testar MarkDown
+### Isso tudo faz parte do curso de Git e GitHub do CursoEmVideo
 ***
 Linha
 ***
-# Título 1 de novo
 Primeiro repositório do  curso de Git e GitHub
 
 Repositório criado durante uma aula ao vivo!
